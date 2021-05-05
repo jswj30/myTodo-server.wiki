@@ -20,5 +20,5 @@
 * 예시 : UserInfo
 
 # Node & NPM Version
-* Node : v14.16.1
+* Node : 14.16.1
 * NPM : 7.11.2
